@@ -1,0 +1,5 @@
+This training manual excerpt outlines essential safety requirements for operators working with robotic equipment. All personnel must complete formal safety training before interacting with automated systems. The training covers system operation, hazard identification, and emergency procedures.
+
+Operators are required to wear appropriate personal protective equipment, including safety gloves and protective eyewear. Loose clothing and accessories are prohibited in operational areas. Entering the robot’s operational zone while the system is active is strictly forbidden.
+
+Emergency stop buttons are installed on all four corners of the work cell and must remain unobstructed at all times. Operators should familiarize themselves with the location and operation of these controls. Adhering to these safety guidelines helps prevent injuries and ensures compliance with workplace safety regulations.

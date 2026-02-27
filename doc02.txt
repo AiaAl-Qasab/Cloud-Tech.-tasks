@@ -1,0 +1,5 @@
+The XR-200 Robotic Arm is a six-axis industrial manipulator designed for precision assembly, material handling, and inspection tasks. It supports payloads of up to 20 kilograms and operates with repeatability accuracy suitable for high-volume production environments. The arm can be mounted on floors, walls, or ceilings, providing flexibility for different factory layouts.
+
+The XR-200 integrates seamlessly with standard PLC systems and supports common industrial communication protocols such as Modbus and Ethernet/IP. This allows it to be deployed alongside existing automation equipment with minimal configuration changes. The control software includes safety zones, collision detection, and customizable motion profiles.
+
+Routine maintenance is essential to ensure long-term reliability. Calibration is recommended every six months, particularly for applications requiring high positional accuracy. Common operational issues include joint overheating due to excessive load cycles and sensor drift caused by environmental vibrations. Proper ventilation, load balancing, and scheduled inspections can significantly extend the system’s operational lifespan.

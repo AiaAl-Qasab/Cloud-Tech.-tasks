@@ -1,0 +1,5 @@
+On March 14, 2024, the primary assembly line experienced an unexpected downtime lasting approximately 45 minutes. The incident occurred during normal operating hours and affected downstream processes, including packaging and quality inspection. Production output for the shift was reduced by an estimated 12 percent.
+
+Initial investigation identified a conveyor belt motor failure as the immediate cause. A detailed root cause analysis revealed that the motor bearings were severely worn due to insufficient lubrication over an extended period. Maintenance records showed that lubrication checks had been performed inconsistently during the previous quarter.
+
+Corrective actions include replacing the damaged motor and inspecting adjacent components for secondary wear. Preventive measures will focus on improving adherence to maintenance schedules, introducing automated lubrication reminders, and conducting weekly visual inspections. These changes are expected to reduce the likelihood of similar failures and improve overall equipment reliability.

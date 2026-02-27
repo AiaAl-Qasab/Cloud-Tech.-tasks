@@ -1,0 +1,5 @@
+Sensor misalignment is a common issue in automated inspection systems and often results in inaccurate or inconsistent measurements. Even minor shifts in sensor position can lead to false defect detection or missed quality issues, particularly in high-speed production lines.
+
+To address this problem, operators should recalibrate the sensor using the alignment tool provided in the maintenance kit. Calibration should be performed on a stable surface with minimal vibration. It is also important to verify that the sensor mounting brackets are securely fastened and free from mechanical play.
+
+Environmental factors such as temperature changes and machine vibration can contribute to gradual misalignment over time. Regular inspection intervals and proper mechanical isolation can help maintain sensor accuracy. Documenting calibration results allows teams to track drift patterns and proactively adjust maintenance schedules before quality issues occur.

@@ -1,0 +1,5 @@
+The software licensing model is designed to accommodate organizations of varying sizes and operational complexity. The standard license, priced at $2,400 per year, includes core analytics, system monitoring, and basic reporting features suitable for small to mid-sized deployments.
+
+The premium plan costs $4,800 per year and adds advanced capabilities such as AI-driven diagnostics, real-time alerts, and priority customer support. This tier is intended for environments where downtime carries significant financial or safety risks.
+
+Enterprise customers may qualify for volume discounts based on the number of deployed systems and contract duration. Flexible pricing options allow organizations to scale their automation solutions while maintaining predictable operational costs.
